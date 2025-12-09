@@ -106,7 +106,7 @@ const StudentListPage = () => {
               // <button className='w-8 h-8 flex items-center justify-center rounded-full bg-lamaYellow'>
               //   <Image src='/plus.png' alt='' width={14} height={14} />
               // </button>
-              <FormModel table="teacher" type="create"/>
+              <FormModel table="student" type="create"/>
             )}
           </div>
         </div>
